@@ -3,7 +3,8 @@
 面向 3 岁宝宝的认知启蒙 PWA，适配 iPad 第 9 代（10.2 英寸，iPadOS 17）。宝宝无需识字，依据图形与语音即可完成「认一认」「找一找」；家长通过家长门管理每日可用时长、英文朗读与学习记录。
 
 - 产品需求与验收标准：[需求确认单 v1](docs/需求确认单-v1.md)
-- 当前状态：v1 已实现并通过桌面自动化测试，待 iPad 真机验收与上线部署
+- 当前状态：v1 已实现、通过桌面自动化测试并部署至 GitHub Pages；待 iPad 真机验收与语音试听确认
+- 线上地址：[https://yajundo.github.io/qianqian-park/](https://yajundo.github.io/qianqian-park/)
 
 <p>
   <img src="docs/screenshots/home.png" alt="首页" width="49%" />
@@ -94,6 +95,8 @@ VITE_BASE=/仓库名/ pnpm build
 ```
 
 ## 部署至 GitHub Pages
+
+线上地址：[https://yajundo.github.io/qianqian-park/](https://yajundo.github.io/qianqian-park/)。
 
 当前仓库采用 `gh-pages` 分支发布。发布脚本会按仓库名自动计算 `VITE_BASE`，执行构建，并将 `dist/` 内容推送到 `gh-pages` 分支：
 
