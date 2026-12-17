@@ -1,0 +1,81 @@
+{
+  "appName": "芊芊乐园",
+  "categories": [
+    {
+      "id": "colors",
+      "name": "颜色",
+      "icon": "🎨",
+      "color": "#E4633A",
+      "soft": "#FFF0E8",
+      "items": [
+        { "id": "red", "name": "红色", "en": "red", "visual": { "type": "color", "value": "#E94B4B" } },
+        { "id": "yellow", "name": "黄色", "en": "yellow", "visual": { "type": "color", "value": "#F5C542" } },
+        { "id": "blue", "name": "蓝色", "en": "blue", "visual": { "type": "color", "value": "#3E8EF7" } },
+        { "id": "green", "name": "绿色", "en": "green", "visual": { "type": "color", "value": "#48B867" } },
+        { "id": "orange", "name": "橙色", "en": "orange", "visual": { "type": "color", "value": "#F59A3C" } },
+        { "id": "purple", "name": "紫色", "en": "purple", "visual": { "type": "color", "value": "#9B6BE8" } },
+        { "id": "pink", "name": "粉色", "en": "pink", "visual": { "type": "color", "value": "#F58EB3" } },
+        { "id": "white", "name": "白色", "en": "white", "visual": { "type": "color", "value": "#FFFFFF" } }
+      ]
+    },
+    {
+      "id": "shapes",
+      "name": "形状",
+      "icon": "🔷",
+      "color": "#2F6FD6",
+      "soft": "#EAF3FF",
+      "items": [
+        { "id": "circle", "name": "圆形", "en": "circle", "visual": { "type": "shape", "shape": "circle", "value": "#3E8EF7" } },
+        { "id": "square", "name": "正方形", "en": "square", "visual": { "type": "shape", "shape": "square", "value": "#F59A3C" } },
+        { "id": "triangle", "name": "三角形", "en": "triangle", "visual": { "type": "shape", "shape": "triangle", "value": "#48B867" } },
+        { "id": "rectangle", "name": "长方形", "en": "rectangle", "visual": { "type": "shape", "shape": "rectangle", "value": "#9B6BE8" } },
+        { "id": "oval", "name": "椭圆形", "en": "oval", "visual": { "type": "shape", "shape": "oval", "value": "#F58EB3" } },
+        { "id": "star", "name": "星形", "en": "star", "visual": { "type": "shape", "shape": "star", "value": "#E94B4B" } },
+        { "id": "heart", "name": "心形", "en": "heart", "visual": { "type": "shape", "shape": "heart", "value": "#E94B4B" } },
+        { "id": "diamond", "name": "菱形", "en": "diamond", "visual": { "type": "shape", "shape": "diamond", "value": "#F5C542" } }
+      ]
+    },
+    {
+      "id": "animals",
+      "name": "动物",
+      "icon": "🐰",
+      "color": "#2E9C63",
+      "soft": "#E9F8EF",
+      "items": [
+        { "id": "cat", "name": "猫", "en": "cat", "visual": { "type": "emoji", "value": "🐱" } },
+        { "id": "dog", "name": "狗", "en": "dog", "visual": { "type": "emoji", "value": "🐶" } },
+        { "id": "rabbit", "name": "兔子", "en": "rabbit", "visual": { "type": "emoji", "value": "🐰" } },
+        { "id": "elephant", "name": "大象", "en": "elephant", "visual": { "type": "emoji", "value": "🐘" } },
+        { "id": "lion", "name": "狮子", "en": "lion", "visual": { "type": "emoji", "value": "🦁" } },
+        { "id": "monkey", "name": "猴子", "en": "monkey", "visual": { "type": "emoji", "value": "🐵" } },
+        { "id": "panda", "name": "熊猫", "en": "panda", "visual": { "type": "emoji", "value": "🐼" } },
+        { "id": "giraffe", "name": "长颈鹿", "en": "giraffe", "visual": { "type": "emoji", "value": "🦒" } }
+      ]
+    },
+    {
+      "id": "objects",
+      "name": "生活物品",
+      "icon": "🧸",
+      "color": "#7C4FD6",
+      "soft": "#F2ECFF",
+      "items": [
+        { "id": "cup", "name": "杯子", "en": "cup", "visual": { "type": "emoji", "value": "🥤" } },
+        { "id": "spoon", "name": "勺子", "en": "spoon", "visual": { "type": "emoji", "value": "🥄" } },
+        { "id": "chair", "name": "椅子", "en": "chair", "visual": { "type": "emoji", "value": "🪑" } },
+        { "id": "book", "name": "书", "en": "book", "visual": { "type": "emoji", "value": "📖" } },
+        { "id": "ball", "name": "球", "en": "ball", "visual": { "type": "emoji", "value": "⚽" } },
+        { "id": "umbrella", "name": "雨伞", "en": "umbrella", "visual": { "type": "emoji", "value": "☂️" } },
+        { "id": "shoes", "name": "鞋子", "en": "shoes", "visual": { "type": "emoji", "value": "👟" } },
+        { "id": "hat", "name": "帽子", "en": "hat", "visual": { "type": "emoji", "value": "🧢" } }
+      ]
+    }
+  ],
+  "phrases": {
+    "enterRecognize": { "text": "认一认，点一点，听一听。", "file": "ui/enter-recognize.wav" },
+    "correct": { "text": "太棒了！", "file": "ui/correct.wav" },
+    "wrong": { "text": "再试一次。", "file": "ui/wrong.wav" },
+    "complete": { "text": "太棒了，你完成了！", "file": "ui/complete.wav" },
+    "rest": { "text": "今天玩到这里，明天见。", "file": "ui/rest.wav" },
+    "warning": { "text": "再玩一会儿，就要休息了。", "file": "ui/warning.wav" }
+  }
+}
