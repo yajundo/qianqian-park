@@ -111,7 +111,7 @@ pnpm deploy:pages
 - 项目仓库：`https://<用户名>.github.io/<仓库名>/`
 - 用户站点仓库（仓库名以 `.github.io` 结尾）：`https://<用户名>.github.io/`
 
-如需绑定自定义域名，在 Pages 设置中添加域名，并将仓库名对应的站点路径改为根路径后重新发布。也可以在本地手动构建并上传 `dist/` 到任意 HTTPS 静态托管；`manifest.webmanifest`、`sw.js` 与离线缓存均按 `VITE_BASE` 生成。
+如需绑定自定义域名，在 Pages 设置中添加域名，并显式指定根路径重新发布：`VITE_BASE=/ pnpm deploy:pages`。也可以在本地手动构建并上传 `dist/` 到任意 HTTPS 静态托管；`manifest.webmanifest`、`sw.js` 与离线缓存均按 `VITE_BASE` 生成。
 
 手动发布方式：
 

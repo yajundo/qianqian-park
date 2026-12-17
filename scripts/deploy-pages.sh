@@ -12,7 +12,9 @@ fi
 remote_url="$(git remote get-url origin)"
 repo_name="$(basename "$remote_url" .git)"
 
-if [[ "$repo_name" == *.github.io ]]; then
+if [[ -n "${VITE_BASE:-}" ]]; then
+  base="$VITE_BASE"
+elif [[ "$repo_name" == *.github.io ]]; then
   base="/"
 else
   base="/$repo_name/"
